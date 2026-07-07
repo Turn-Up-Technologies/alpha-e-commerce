@@ -53,7 +53,7 @@ export const MobileSidebar: React.FC<MobileSidebarProps> = ({ isOpen, onClose })
                 onClick={onClose}
                 className="font-display font-bold text-xl tracking-widest text-gradient-silver"
               >
-                AURA
+                ALPHA
               </Link>
               <button
                 onClick={onClose}

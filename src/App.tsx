@@ -49,7 +49,7 @@ const LoadingScreen: React.FC<{ onComplete: () => void }> = ({ onComplete }) => 
     <div className="fixed inset-0 z-[9999] bg-[#030303] flex flex-col items-center justify-center space-y-4">
       <div className="relative flex items-center justify-center">
         <h1 className="font-display font-bold text-4xl tracking-widest text-white select-none">
-          AURA
+          ALPHA
         </h1>
         <span className="absolute -right-3 -top-1 w-2 h-2 rounded-full bg-indigo-500 animate-ping" />
       </div>

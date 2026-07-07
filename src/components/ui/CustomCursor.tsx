@@ -73,7 +73,7 @@ export const CustomCursor: React.FC = () => {
     <>
       {/* Outer Glowing Ring */}
       <motion.div
-        className="fixed top-0 left-0 w-8 h-8 rounded-full border border-indigo-500/50 pointer-events-none z-[9999] hidden lg:block"
+        className="fixed top-0 left-0 w-8 h-8 rounded-full border border-cyan-400/55 pointer-events-none z-[9999] hidden lg:block"
         style={{
           x: cursorXSpring,
           y: cursorYSpring,
@@ -82,17 +82,17 @@ export const CustomCursor: React.FC = () => {
         }}
         animate={{
           scale: isHovered ? 1.6 : 1,
-          backgroundColor: isHovered ? "rgba(99, 102, 241, 0.1)" : "rgba(99, 102, 241, 0)",
-          borderColor: isHovered ? "rgba(168, 85, 247, 0.8)" : "rgba(99, 102, 241, 0.5)",
+          backgroundColor: isHovered ? "rgba(14, 165, 233, 0.14)" : "rgba(14, 165, 233, 0)",
+          borderColor: isHovered ? "rgba(20, 184, 166, 0.9)" : "rgba(56, 189, 248, 0.55)",
           boxShadow: isHovered
-            ? "0 0 15px rgba(168, 85, 247, 0.3)"
-            : "0 0 0px rgba(99, 102, 241, 0)",
+            ? "0 0 20px rgba(20, 184, 166, 0.4)"
+            : "0 0 0px rgba(14, 165, 233, 0)",
         }}
         transition={{ type: "tween", ease: "backOut", duration: 0.2 }}
       />
       {/* Inner Dot */}
       <motion.div
-        className="fixed top-0 left-0 w-2 h-2 bg-indigo-500 rounded-full pointer-events-none z-[9999] hidden lg:block"
+        className="fixed top-0 left-0 w-2 h-2 bg-cyan-500 rounded-full pointer-events-none z-[9999] hidden lg:block"
         style={{
           x: cursorX,
           y: cursorY,
@@ -101,7 +101,7 @@ export const CustomCursor: React.FC = () => {
         }}
         animate={{
           scale: isHovered ? 0.5 : 1,
-          backgroundColor: isHovered ? "#ec4899" : "#6366f1",
+          backgroundColor: isHovered ? "#f43f5e" : "#0ea5e9",
         }}
       />
     </>

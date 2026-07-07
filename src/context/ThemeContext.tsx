@@ -11,7 +11,7 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [theme, setTheme] = useState<Theme>(() => {
-    const saved = localStorage.getItem("aura-theme");
+    const saved = localStorage.getItem("alpha-theme");
     return (saved as Theme) || "dark";
   });
 
@@ -24,7 +24,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       root.classList.add("light");
       root.classList.remove("dark");
     }
-    localStorage.setItem("aura-theme", theme);
+    localStorage.setItem("alpha-theme", theme);
   }, [theme]);
 
   const toggleTheme = () => {

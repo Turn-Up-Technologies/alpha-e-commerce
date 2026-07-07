@@ -25,13 +25,13 @@ const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [cart, setCart] = useState<CartItem[]>(() => {
-    const saved = localStorage.getItem("aura-cart");
+    const saved = localStorage.getItem("alpha-cart");
     return saved ? JSON.parse(saved) : [];
   });
   const [isCartOpen, setIsCartOpen] = useState(false);
 
   useEffect(() => {
-    localStorage.setItem("aura-cart", JSON.stringify(cart));
+    localStorage.setItem("alpha-cart", JSON.stringify(cart));
   }, [cart]);
 
   const addToCart = (product: Product, quantity: number, color: { name: string; hex: string }) => {

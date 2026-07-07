@@ -70,7 +70,7 @@ export const Footer: React.FC = () => {
           <div>
             <h4 className="font-display font-medium text-dark-text text-sm">Two-Year Comprehensive Warranty</h4>
             <p className="text-xs text-dark-muted mt-1 leading-relaxed">
-              Every AURA piece is covered under our premium factory-backed coverage guarantee.
+              Every ALPHA piece is covered under our premium factory-backed coverage guarantee.
             </p>
           </div>
         </div>
@@ -84,7 +84,7 @@ export const Footer: React.FC = () => {
             to="/"
             className="font-display font-bold text-2xl tracking-widest text-gradient-silver inline-block"
           >
-            AURA
+            ALPHA
           </Link>
           <p className="text-sm text-dark-muted leading-relaxed">
             High-end designer tech accessories, audiophile-grade sound, and smart ambient objects engineered to craft the modern workspace.
@@ -210,7 +210,7 @@ export const Footer: React.FC = () => {
           </form>
           {isSubscribed && (
             <p className="text-[10px] text-green-400 animate-fade-in">
-              Curation subscription activated. Welcome to AURA.
+              Curation subscription activated. Welcome to ALPHA.
             </p>
           )}
         </div>
@@ -218,7 +218,7 @@ export const Footer: React.FC = () => {
 
       {/* Copyright */}
       <div className="border-t border-dark-border/40 py-8 text-center text-[10px] text-dark-muted space-y-1.5">
-        <p>© {new Date().getFullYear()} AURA Spaces. All designs reserved.</p>
+        <p>© {new Date().getFullYear()} ALPHA Spaces. All designs reserved.</p>
         <p className="opacity-50">Precision Workspace Craftsmanship.</p>
         <p className="text-[10px] text-indigo-400/80 font-medium">
           Made by <span className="text-indigo-400 font-semibold">muhammadaminaamir</span> • <a href="mailto:muhammadaminaamir@gmail.com" className="hover:underline hover:text-indigo-300">muhammadaminaamir@gmail.com</a>

@@ -55,7 +55,7 @@ export const Contact: React.FC = () => {
               </div>
               <h3 className="font-display font-semibold text-sm text-white">Inquiry Transmitted</h3>
               <p className="text-xs text-dark-muted max-w-xs mx-auto leading-relaxed">
-                Thank you for reaching out. An AURA curator will respond to your registered email address within 24 hours.
+                Thank you for reaching out. An ALPHA curator will respond to your registered email address within 24 hours.
               </p>
             </motion.div>
           ) : (
@@ -134,13 +134,13 @@ export const Contact: React.FC = () => {
                 <div className="w-8 h-8 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-indigo-400">
                   <Mail className="w-4 h-4" />
                 </div>
-                <span>curations@auraspaces.com</span>
+                <span>curations@alphaspaces.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-indigo-400">
                   <Phone className="w-4 h-4" />
                 </div>
-                <span>+1 (800) AURA-DESIGNS</span>
+                <span>+1 (800) ALPHA-DESIGNS</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-white/5 border border-white/5 flex items-center justify-center text-indigo-400">
@@ -163,7 +163,7 @@ export const Contact: React.FC = () => {
                 <span className="w-1.5 h-1.5 bg-indigo-500 rounded-full" />
               </span>
               <span className="px-2 py-0.5 bg-zinc-900 border border-zinc-800 text-[8px] font-bold text-white uppercase rounded mt-1.5 tracking-wider shadow-lg">
-                AURA NYC HQ
+                ALPHA NYC HQ
               </span>
             </div>
 

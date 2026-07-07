@@ -72,7 +72,7 @@ export const Checkout: React.FC = () => {
 
     setFormErrors([]);
     // Success: trigger confetti, generate order number, clear cart
-    const generatedId = `AURA-${Math.floor(100000 + Math.random() * 900000)}`;
+    const generatedId = `ALPHA-${Math.floor(100000 + Math.random() * 900000)}`;
     setOrderId(generatedId);
     setStep("success");
 

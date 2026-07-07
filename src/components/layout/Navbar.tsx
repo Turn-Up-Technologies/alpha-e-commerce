@@ -99,7 +99,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onMobileMenuOpen }) => {
             to="/"
             className="font-display font-bold text-2xl tracking-widest text-gradient-silver hover:opacity-90 transition-opacity flex items-center gap-1.5"
           >
-            AURA
+            ALPHA
             <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-pulse-subtle" />
           </Link>
 

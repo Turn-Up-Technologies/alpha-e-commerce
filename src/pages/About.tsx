@@ -59,7 +59,7 @@ export const About: React.FC = () => {
     {
       year: "2024",
       title: "The Genesis",
-      desc: "AURA was conceived by a small group of design engineers frustrated with plastic, common desktop setups.",
+      desc: "ALPHA was conceived by a small group of design engineers frustrated with plastic, common desktop setups.",
     },
     {
       year: "2025",
@@ -115,7 +115,7 @@ export const About: React.FC = () => {
             animate={{ opacity: 1 }}
             className="text-sm md:text-base text-dark-muted leading-relaxed"
           >
-            We believe that the tools and objects you surround yourself with shape your focus, your mood, and your thoughts. The common workspace has been flooded with disposable components. AURA stands against that trend by engineering titanium, aluminum, and fine-grain wood items that persist.
+            We believe that the tools and objects you surround yourself with shape your focus, your mood, and your thoughts. The common workspace has been flooded with disposable components. ALPHA stands against that trend by engineering titanium, aluminum, and fine-grain wood items that persist.
           </motion.p>
         </div>
 
@@ -142,7 +142,7 @@ export const About: React.FC = () => {
       {/* Brand Values */}
       <section className="space-y-12">
         <h2 className="font-display font-bold text-2xl text-center text-gradient-silver">
-          AURA Commitments
+          ALPHA Commitments
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {brandValues.map((val, idx) => (

@@ -25,7 +25,7 @@ export const Cart: React.FC = () => {
     setPromoError("");
     setPromoSuccess("");
 
-    if (promoCode.trim().toUpperCase() === "AURA2026") {
+    if (promoCode.trim().toUpperCase() === "ALPHA2026") {
       setDiscountPercent(0.15); // 15% discount
       setPromoSuccess("Promo code applied! 15% off your order.");
     } else if (promoCode.trim() === "") {
@@ -161,7 +161,7 @@ export const Cart: React.FC = () => {
               <form onSubmit={handleApplyPromo} className="flex gap-2">
                 <input
                   type="text"
-                  placeholder="e.g., AURA2026"
+                  placeholder="e.g., ALPHA2026"
                   value={promoCode}
                   onChange={(e) => setPromoCode(e.target.value)}
                   className="flex-1 bg-white/5 border border-white/10 rounded-xl py-2 px-3 text-xs text-white placeholder-white/20 focus:outline-none focus:border-indigo-500/50"

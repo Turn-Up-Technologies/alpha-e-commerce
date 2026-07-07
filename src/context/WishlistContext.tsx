@@ -11,12 +11,12 @@ const WishlistContext = createContext<WishlistContextType | undefined>(undefined
 
 export const WishlistProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [wishlist, setWishlist] = useState<Product[]>(() => {
-    const saved = localStorage.getItem("aura-wishlist");
+    const saved = localStorage.getItem("alpha-wishlist");
     return saved ? JSON.parse(saved) : [];
   });
 
   useEffect(() => {
-    localStorage.setItem("aura-wishlist", JSON.stringify(wishlist));
+    localStorage.setItem("alpha-wishlist", JSON.stringify(wishlist));
   }, [wishlist]);
 
   const toggleWishlist = (product: Product) => {

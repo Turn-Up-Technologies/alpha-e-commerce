@@ -233,7 +233,7 @@ const BASE_PRODUCTS: Product[] = [
   },
   {
     id: "prod-7",
-    name: "Aura Pods Pro Studio",
+    name: "Alpha Pods Pro Studio",
     price: 199,
     category: "acoustics",
     rating: 4.9,
@@ -288,7 +288,7 @@ const BASE_PRODUCTS: Product[] = [
   },
   {
     id: "prod-9",
-    name: "Aura SoundBar Studio",
+    name: "Alpha SoundBar Studio",
     price: 299,
     originalPrice: 349,
     category: "acoustics",
@@ -400,7 +400,7 @@ const BASE_PRODUCTS: Product[] = [
   },
   {
     id: "prod-13",
-    name: "Aura Titanium Smart Ring",
+    name: "Alpha Titanium Smart Ring",
     price: 299,
     category: "wearables",
     rating: 4.6,
@@ -516,7 +516,7 @@ const generateExtraProducts = (): Product[] => {
     "Apex", "Zenith", "Vortex", "Aero", "Lumina", "Spectre", "Helix", "Chronos", 
     "Eclipse", "Horizon", "Nova", "Stellar", "Quantum", "Nexus", "Element", "Prism",
     "Carbon", "Vector", "Vertex", "Pulse", "Sonic", "Hydro", "Phantom", "Giga",
-    "Sigma", "Delta", "Aura", "Prime", "Ultra", "Max", "Mini", "Pro", "Air", "Flow"
+    "Sigma", "Delta", "Alpha", "Prime", "Ultra", "Max", "Mini", "Pro", "Air", "Flow"
   ];
   const nouns = [
     "Headset", "Keyboard", "Keycap Set", "Desk Pad", "Laptop Stand", "Monitor Mount", 
@@ -578,8 +578,8 @@ const generateExtraProducts = (): Product[] => {
       `Sustainably sourced premium material casing`,
       `High-precision engineering fit and finish`,
       `Designed with an ergonomic geometric layout`,
-      `Seamless integration with the AURA ecosystems`,
-      `Includes 2-year AURA factory warranty coverage`
+      `Seamless integration with the ALPHA ecosystems`,
+      `Includes 2-year ALPHA factory warranty coverage`
     ];
 
     extras.push({

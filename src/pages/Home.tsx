@@ -48,7 +48,7 @@ export const Home: React.FC = () => {
     {
       name: "Adrian Vane",
       role: "Architect & Spatial Designer",
-      comment: "AURA's acoustics completely changed my desk workspace. Sound quality matches the pure minimalist aesthetics.",
+      comment: "ALPHA's acoustics completely changed my desk workspace. Sound quality matches the pure minimalist aesthetics.",
       rating: 5,
     },
     {
@@ -66,7 +66,7 @@ export const Home: React.FC = () => {
   ];
 
   return (
-    <div className="relative w-full overflow-hidden bg-gradient-aurora">
+    <div className="relative w-full overflow-hidden bg-gradient-alpha">
       {/* 1. Hero Section */}
       <section className="relative min-h-[90vh] flex items-center justify-center pt-24 px-6">
         <div className="max-w-5xl mx-auto text-center space-y-8 z-10">
@@ -109,9 +109,9 @@ export const Home: React.FC = () => {
       </section>
 
       {/* 2. Brand Ribbon (Infinite scroll) */}
-      <section className="bg-black py-10 border-y border-dark-border/40 overflow-hidden relative">
-        <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-black to-transparent z-10" />
-        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-black to-transparent z-10" />
+      <section className="bg-dark-card/90 py-10 border-y border-dark-border/40 overflow-hidden relative backdrop-blur-sm">
+        <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-dark-card to-transparent z-10" />
+        <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-dark-card to-transparent z-10" />
         <div className="flex w-[200%] animate-infinite-scroll">
           {/* Render twice for continuous loop */}
           {[...brandLogos, ...brandLogos].map((brand, idx) => (
@@ -336,7 +336,7 @@ export const Home: React.FC = () => {
           <form
             onSubmit={(e) => {
               e.preventDefault();
-              alert("Thank you for subscribing to AURA!");
+              alert("Thank you for subscribing to ALPHA!");
             }}
             className="flex flex-col sm:flex-row items-center gap-3 max-w-md mx-auto relative"
           >
